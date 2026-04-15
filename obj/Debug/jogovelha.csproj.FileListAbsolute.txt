@@ -1,0 +1,10 @@
+C:\Users\Aluno.FATECITU\source\repos\jogovelha\jogovelha\obj\Debug\jogovelha.csproj.AssemblyReference.cache
+C:\Users\Aluno.FATECITU\source\repos\jogovelha\jogovelha\obj\Debug\JogoDaVelha.Form1.resources
+C:\Users\Aluno.FATECITU\source\repos\jogovelha\jogovelha\obj\Debug\jogovelha.Properties.Resources.resources
+C:\Users\Aluno.FATECITU\source\repos\jogovelha\jogovelha\obj\Debug\jogovelha.csproj.GenerateResource.cache
+C:\Users\Aluno.FATECITU\source\repos\jogovelha\jogovelha\obj\Debug\jogovelha.csproj.CoreCompileInputs.cache
+C:\Users\Aluno.FATECITU\source\repos\jogovelha\jogovelha\bin\Debug\jogovelha.exe.config
+C:\Users\Aluno.FATECITU\source\repos\jogovelha\jogovelha\bin\Debug\jogovelha.exe
+C:\Users\Aluno.FATECITU\source\repos\jogovelha\jogovelha\bin\Debug\jogovelha.pdb
+C:\Users\Aluno.FATECITU\source\repos\jogovelha\jogovelha\obj\Debug\jogovelha.exe
+C:\Users\Aluno.FATECITU\source\repos\jogovelha\jogovelha\obj\Debug\jogovelha.pdb
